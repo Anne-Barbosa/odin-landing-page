@@ -17,8 +17,15 @@ At this stage, I have completed:
 - Call-to-action section
 - Footer
 - Image placeholders with descriptive `alt` text
+- Main page layout using CSS Flexbox
+- Header and hero alignment
+- Information cards layout
+- Quote section styling
+- Call-to-action layout
+- Footer styling
+- Typography, colors, spacing, and buttons based on the provided design
 
-The CSS layout and styling are currently in progress.
+The project closely follows the design provided by **The Odin Project** while using my own text and images.
 
 ## Skills Practiced 
 
@@ -32,6 +39,13 @@ The CSS layout and styling are currently in progress.
 - Organizing multi-sections webpages
 - Preparing HTML for Flexbox layouts
 - Git and GitHub workflow
+- CSS selectors
+- CSS colors and typography
+- CSS spacing (margin and padding)
+- Flexbox (`display: flex`)
+- Flexbox alignment (`justify-content`, `align-items`)
+- Flexbox direction (`flex-direction`)
+
 
 ## Project Structure
 
@@ -49,6 +63,8 @@ odin-landing-page/
 
 ## Credits
 
+This project follows the design provided by **The Odin Project**.
+
 The images used in this project are free to use and were obtained from: 
 
 **Pexels** - https://www.pexels.com/pt-br/
@@ -63,4 +79,6 @@ Individual image authors are credited below:
 
 ## Reflection
 
-This project is helping me practice transforming a design mockup into a real webpage using HTML before focusing on the CSS implementation. It has reinforced the importance of organizing page content into logical sections and preparing a clean HTML structure for Flexbox layouts.
+This project has been a valuable exercise in recreating a webpage from a design mockup using only HTML and CSS. It strengthened my understanding of Flexbox by requiring me to build the layout section by section, paying attention to alignment, spacing, typography, and visual hierarchy.
+
+Rather than aiming for a pixel-perfect copy, I focused on applying the concepts learned throughout The Odin Project Foundations course and writing clean, organized, and maintainable code.
